@@ -1,0 +1,413 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Work Sans", sans-serif; ;
+}
+.container{
+    width: 90%;
+    margin: 0 auto;
+    border: 1px solid red;
+}
+header{
+    
+    position: sticky;
+    top: 0;
+    background-color: aliceblue;
+    z-index: 10;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+.nav-logo{
+    display: flex;
+    align-items: center;
+    color: #D27722;
+}
+.nav-logo img{
+    width: 24px;
+    height: 24px;
+    
+}
+.nav-logo h2{
+    font-weight:85px;
+    font-size: 55px;
+
+}
+/* .nav-links */
+.nav-links{
+    display: flex;
+    align-items: center;
+}
+.nav-links a {
+    text-decoration: none;
+    list-style: none;
+    margin-left: 38px;
+    background-color: aqua;
+    font-weight: 600;
+    font-size: 18px;
+}
+.hero img{
+    width: 518px;
+    height: 407px;
+    border-radius: 32px;
+    display: flex;
+
+}
+.nav-logo h2 {
+    font-weight: 900;
+    font-size: 25px;
+}
+/* Hero block */
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+.hero-text {
+    width: 45%;
+    height: 446px;
+    margin: 25px;
+}
+.hero-text h1 {
+ font-weight: 700;
+ font-size: 61px;   
+}
+.hero-text p {
+    font-weight: 400 ;
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+.hero-text h1 span {
+color: #D27722;
+}
+.hero-btns{
+display: flex;
+gap: 15px ;
+margin-top: 15px;
+}
+.hero-btns button{
+    font-size: 18px;
+    font-weight: 500;
+    background-color: #D27722;
+    color: aliceblue;
+    padding: 13px 40px ;
+    border-color: #D27722; 
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+
+}
+.hero-btns button img {
+
+}
+.hero-btns button:hover{
+    background-color: white;
+    color: #D27722;
+    border: 2px solid #D27722;
+
+}
+.hero-img{
+    width: 50%;
+}
+.hero-img img{
+    width: 100%;
+}
+.first{
+    display: flex; 
+    gap: 10px;
+}
+.first img{
+    width: 24px;
+    height: 24px;
+}
+.rate .card{
+width: 238px;
+height: 121px;
+text-align: center;
+display: flex;
+flex-direction: column;
+gap: 10px;
+align-items: center;
+
+}
+.rate .card h3{
+    font-weight: 700;
+    font-size: 40px;
+    letter-spacing: -2%;
+    color: #D27722; 
+}
+.rate .card span{
+    font-weight: 400;
+    font-size: 18px;
+    color: #403D39;
+}
+.rate {
+    display: flex;
+    gap: 29px;
+    width: 1085px;
+    height: 148px;
+    margin: 30px auto;
+}
+.star{
+display: flex;
+align-items: center;
+gap: 10px;
+width: 101px;
+height: 47px;
+justify-content: center;
+}
+.star img{
+    width: 27px;
+    height: 25px;
+}
+.cards{
+    width: 1313px;
+    margin: 0 auto;
+    position: relative;
+
+}
+.cards-top img{
+    width: 46px;
+    height: 34px;
+
+}
+.cards-top h2 {
+    font-size: 50px;
+    font-weight: 600;
+    letter-spacing: -2%;
+}
+.card-flex{
+display: flex;
+gap: 10px;
+align-items: center;
+
+}
+.cards-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.cook-cards{
+    width: 421px;
+    height: 121px;
+    border-radius: 16px;
+    border: 2px solid #D27722;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+   
+}
+.cook-cards:hover{
+    background-color: #D27722;
+    color: aliceblue;
+}
+.cards-mid{
+display: flex;
+flex-wrap: wrap;
+gap: 15px;
+margin: 0 auto ;
+}
+.cards-bottom{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  position: absolute;
+  bottom: -50px;
+  right: 30px;
+
+
+}
+.cards-bottom span{
+    font-size: 15px;
+    font-weight: 500;
+
+}
+.benefit{
+    text-align: center;
+    
+    
+}
+.ben-cards{
+    display: flex;
+    width: 1312px;
+    height: 308px;
+    gap: 58px;
+    align-items: center;
+}
+.ben-first{
+    align-items: center;
+    margin: 0 auto;
+    gap: 15px;
+    
+}
+.Level{
+    width: 284px;
+    height: 180px;
+    background-color: #D27722;
+    color: beige;
+    border-radius: 16px;
+    padding: 24px;
+    text-align: end;
+    position: absolute;
+    bottom: -50px;
+    left: -25px;
+}
+.second{
+    position: relative;
+
+
+}
+.third-card{
+ width: 646px;
+ height: 148px;
+ border-radius: 16px;
+ padding: 16px;
+ display: flex;
+ gap: 7px;
+ border: 2px solid #D27722;
+
+}
+.third-card img{
+  width: 32px;
+  height: 32px;
+
+}
+.section-four{
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 25px ;
+    align-items: center;
+}
+.sf-right{
+    display: flex;
+    flex-direction: column ;
+    gap: 30px;
+}
+.firts-pro{
+    display: flex;
+    margin: 0 auto;
+    
+}
+.section-five{
+    width: 1320px;
+     margin: 0 auto;
+}
+.work h2{
+    font-size: 50px;
+    font-weight: 600;
+
+}
+.work img{
+    width: 61px;
+    height: 17px;
+}
+.work{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.get{
+    font-size: 16px;
+    font-weight: 400;
+
+}
+.five-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.first-pro{
+    display: flex;
+    position: relative;
+    padding: 20px 0;
+    margin: 0 auto;
+
+}
+.first-pro .img-f {
+width: 105px;
+height: 105px;
+position: absolute;
+top: -25px ;
+
+}
+.food{
+    width: 567px;
+    height: 390px;
+
+}
+.food-text h2{
+    font-size: 36px;
+font-weight: 600;
+}
+.food-text p{
+    font-size: 18px;
+    font-weight: 400;
+}
+.food-text h4{
+    width: 157px;
+    height: 41px;
+    background-color: #D27722;
+    color:  white;
+    border-radius: 4px;
+    font-size: 20px;
+    font-weight: 500;
+    text-align: center;
+    
+}
+.food-text{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+
+}
+.five-top{
+    margin-bottom: 70px;
+
+}
+.footer{
+    width: 100%;
+    background-color: #D27722;
+    color: white;
+    padding: 50px 80px ;
+}
+.footer-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+
+}
+.logo h1{
+    font-size: 60px;
+    font-weight: bold;
+}
+.links a:hover{
+    text-decoration: underline;
+}
+hr{
+    margin: 40px 0;
+    border: 0;
+    border-top: 1px solid rgba(red, green, blue, alpha);
+}
+.footer-bottom h4{
+    margin-bottom: 10px;
+}
+.copy{
+    align-self: flex-end;
+}
+.links{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.footer-bottom{
+    display: flex;
+    justify-content: space-between;
+}  
+
